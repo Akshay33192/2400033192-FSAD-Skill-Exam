@@ -19,7 +19,6 @@ public class Inventory
     private Date date;
 
     private String status;
-    private int quantity;
 
     public Inventory() {}
 
@@ -61,13 +60,5 @@ public class Inventory
 
     public void setStatus(String status) {
         this.status = status;
-    }
-
-    public int getQuantity() {
-        return quantity;
-    }
-
-    public void setQuantity(int quantity) {
-        this.quantity = quantity;
     }
 }
